@@ -119,7 +119,7 @@ body::before {
   align-items: center;
   gap: 10px;
   padding: 11px 14px;
-  border-radius: 10px;
+  border-radius: 16px;
   color: var(--text2);
   text-decoration: none;
   transition: background .18s var(--ease), color .18s var(--ease);
@@ -192,7 +192,7 @@ body::before {
   padding: 15px 16px;
   background: rgba(52, 211, 153, 0.06);
   border: 1px solid rgba(52, 211, 153, 0.18);
-  border-radius: 12px;
+  border-radius: 18px;
   margin-bottom: 22px;
 }
 
@@ -290,7 +290,7 @@ body::before {
   border: 1px solid var(--border);
   background: var(--bg3);
   color: var(--text2);
-  border-radius: 12px;
+  border-radius: 20px;
   cursor: pointer;
   font-size: 11.5px;
   transition: background .18s var(--ease), color .18s var(--ease), border-color .18s var(--ease);
@@ -311,7 +311,7 @@ body::before {
   gap: 15px;
   padding: 15px 16px;
   background: var(--bg3);
-  border-radius: 12px;
+  border-radius: 20px;
   border: 1px solid var(--border);
 }
 
@@ -390,7 +390,7 @@ input:checked + .slider:before {
   width: 100%;
   height: 38px;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 16px;
   cursor: pointer;
   background: var(--bg3);
 }
@@ -404,7 +404,7 @@ input:checked + .slider:before {
   gap: 7px;
   padding: 15px;
   background: var(--bg3);
-  border-radius: 12px;
+  border-radius: 20px;
   border: 1px solid var(--border);
   max-height: 380px;
   overflow-y: auto;
@@ -417,7 +417,7 @@ input:checked + .slider:before {
   padding: 10px 13px;
   background: var(--bg2);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 16px;
   cursor: pointer;
   transition: border-color .18s var(--ease), background .18s var(--ease);
 }
@@ -450,7 +450,7 @@ input:checked + .slider:before {
 ═══════════════════════════════════════════════ */
 .btn-primary, .btn-secondary, .btn-ghost {
   padding: 10px 18px;
-  border-radius: 12px;
+  border-radius: 18px;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -496,7 +496,7 @@ input:checked + .slider:before {
   padding: 13px 18px;
   background: var(--down);
   color: #06231a;
-  border-radius: 12px;
+  border-radius: 20px;
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
   transform: translateY(100px);
   opacity: 0;
@@ -513,7 +513,7 @@ input:checked + .slider:before {
 .about-content {
   background: var(--bg3);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 26px;
   padding: 30px;
 }
 
@@ -576,7 +576,7 @@ input:checked + .slider:before {
   padding: 10px 15px;
   background: var(--bg2);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 18px;
   color: var(--text2);
   text-decoration: none;
   font-size: 12px;
@@ -606,7 +606,7 @@ input:checked + .slider:before {
 
 /* ── Paletas de color (las mismas que Android; las pinta palettes.js) ── */
 .pal-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
-.pal-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; text-align: left; border: 1px solid var(--border); border-radius: 10px; background: var(--bg3); color: var(--text); font-family: inherit; cursor: pointer; transition: border-color .18s var(--ease), background .18s var(--ease); }
+.pal-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; text-align: left; border: 1px solid var(--border); border-radius: 16px; background: var(--bg3); color: var(--text); font-family: inherit; cursor: pointer; transition: border-color .18s var(--ease), background .18s var(--ease); }
 .pal-item:hover { border-color: var(--border-accent); }
 .pal-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .pal-item[aria-checked="true"] { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
