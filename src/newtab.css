@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════
    TASALO — New Tab v2 (Firefox)
    "Quiet Glass" — paneles sobrios, un acento,
-   fondo estático con un halo lento y discreto
+   fondo solido
 ═══════════════════════════════════════════════ */
 
 :root {
@@ -54,20 +54,10 @@
   --glass-shadow-hover: 0 14px 36px rgba(20, 22, 35, 0.10);
 }
 
-/* Fondo — un único halo suave, quieto por defecto */
+/* Fondo solido */
 body::before {
   content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:
-    radial-gradient(ellipse 70% 55% at 18% 0%, var(--accent-soft) 0%, transparent 55%),
-    radial-gradient(ellipse 55% 45% at 88% 85%, rgba(52,211,153,0.06) 0%, transparent 55%),
-    var(--bg);
-}
-
-:root.light body::before{
-  background:
-    radial-gradient(ellipse 70% 55% at 18% 0%, var(--accent-soft) 0%, transparent 55%),
-    radial-gradient(ellipse 55% 45% at 88% 85%, rgba(23,160,110,0.05) 0%, transparent 55%),
-    var(--bg);
+  background:var(--bg);
 }
 
 /* Se elimina el body::after animado de blobs: un fondo quieto es más elegante */
@@ -114,7 +104,7 @@ body{
   font-family:var(--mono);font-size:11px;font-weight:600;
 }
 .ti .tsrc{font-size:8px;opacity:.4;letter-spacing:.1em;text-transform:uppercase}
-.ti .tcur{font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--text2)}
+.ti .tcur{font-size:10px;font-weight:600;letter-spacing:.06em;color:var(--text2)}
 .ti .tval{font-weight:700}
 .ti .tunit{font-size:8px;opacity:.4;margin-left:1px}
 .ti .tarr{font-size:8px}
@@ -187,7 +177,6 @@ body{
 
 .hbtn:hover{
   color:var(--text);border-color:var(--border-accent);
-  transform:translateY(-1px);
 }
 
 /* Tasas (rates-view.css pinta las tarjetas; la barra de fuentes va en la cabecera, #srcHost) */
@@ -224,7 +213,6 @@ body{
 }
 
 #yearWidget:hover{
-  transform:translateY(-2px);
   box-shadow:var(--glass-shadow-hover);
 }
 
@@ -232,7 +220,7 @@ body{
 
 #ywTitle{
   display:flex;align-items:center;gap:7px;
-  font-size:10px;font-weight:700;letter-spacing:.1em;
+  font-size:10px;font-weight:600;letter-spacing:.1em;
   text-transform:uppercase;color:var(--text2);
 }
 
@@ -265,7 +253,7 @@ body{
   letter-spacing:.03em;text-align:center;flex:1;
 }
 .mtick.past{color:var(--text2)}
-.mtick.now{color:var(--accent);font-weight:700}
+.mtick.now{color:var(--accent);font-weight:600}
 
 #ystats{
   display:grid;grid-template-columns:repeat(3,1fr);
@@ -285,10 +273,10 @@ body{
 #ywQuote{
   display:flex;align-items:flex-start;gap:8px;
   margin-top:14px;padding-top:12px;border-top:1px solid var(--border);
-  font-size:12px;color:var(--text2);line-height:1.5;font-style:italic;
+  font-size:12px;color:var(--text2);line-height:1.5;
 }
 
-#ywQuoteIcon{flex-shrink:0;font-style:normal}
+#ywQuoteIcon{flex-shrink:0}
 
 /* ═══════════════════════════════════════════════
    FOOTER

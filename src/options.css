@@ -54,9 +54,7 @@ body::before {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background:
-    radial-gradient(ellipse 70% 55% at 10% 0%, var(--accent-soft) 0%, transparent 55%),
-    var(--bg);
+  background: var(--bg);
 }
 
 .layout {
@@ -471,7 +469,7 @@ input:checked + .slider:before {
   color: var(--on-accent, #fff);
 }
 
-.btn-primary:hover { transform: translateY(-1px); filter: brightness(1.08); }
+.btn-primary:hover { filter: brightness(1.08); }
 
 .btn-secondary {
   background: var(--bg3);
@@ -596,7 +594,6 @@ input:checked + .slider:before {
 .btn-link:hover {
   border-color: var(--border-accent);
   color: var(--text);
-  transform: translateY(-1px);
 }
 
 .about-footer {
@@ -607,7 +604,7 @@ input:checked + .slider:before {
 
 .about-footer p { font-size: 11.5px; color: var(--text3); margin-bottom: 7px; }
 
-.disclaimer { font-size: 10.5px; color: var(--text3); font-style: italic; }
+.disclaimer { font-size: 10.5px; color: var(--text3); }
 
 /* Scrollbar */
 ::-webkit-scrollbar { width: 8px; height: 8px; }

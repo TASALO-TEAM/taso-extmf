@@ -35,10 +35,10 @@
 .rv-compact .rv-seg { position: sticky; top: 0; z-index: 3; background: linear-gradient(var(--bg3), var(--bg3)), var(--bg); }
 .rv-card { position: relative; border-radius: 18px; background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow-1); }
 .rv-rate { overflow: hidden; display: flex; flex-direction: column; gap: 2px; min-height: 118px; padding: 12px 12px 34px; cursor: pointer; isolation: isolate; transition: transform .18s, border-color .18s, box-shadow .18s; }
-.rv-rate:hover { transform: translateY(-2px); border-color: var(--border-accent); box-shadow: var(--glass-shadow-hover, var(--shadow-2)); }
-@media (prefers-reduced-motion: reduce) { .rv-rate { transition: none; } .rv-rate:hover { transform: none; } }
+.rv-rate:hover { border-color: var(--border-accent); box-shadow: var(--glass-shadow-hover, var(--shadow-2)); }
+@media (prefers-reduced-motion: reduce) { .rv-rate { transition: none; } }
 .rv-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.rv-code { font-family: var(--mono, ui-monospace, monospace); font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--text2); }
+.rv-code { font-family: var(--mono, ui-monospace, monospace); font-size: 11px; font-weight: 600; letter-spacing: .04em; color: var(--text2); }
 .rv-ico { font-size: 14px; line-height: 1; }
 .rv-flag { display: inline-block; vertical-align: middle; border-radius: 3px; }
 .rv-name { font-size: 11px; color: var(--text3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
