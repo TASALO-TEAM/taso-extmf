@@ -187,7 +187,7 @@ async function renderCurrenciesList() {
 
   container.textContent = '';
   for (const currency of availableCurrencies) {
-    const meta = CURRENCY_META[currency] || { name: currency, flag: '💱' };
+    const meta = CURRENCY_META[currency] || { name: currency, flag: '' };
     const isSelected = selected.length === 0 || selected.includes(currency);
 
     const item = document.createElement('div');

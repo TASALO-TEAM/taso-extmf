@@ -25,15 +25,15 @@ const WATCHED = ['settings', 'eltoqueRates', 'eltoqueMeta', 'bccRates', 'qvapayR
 // En QvaPay las claves son MÉTODOS DE PAGO: cada valor es cuánto del método se obtiene por 1 USD.
 const QVAPAY_ORDER = ['CUP', 'MLC', 'TROPIPAY', 'ETECSA', 'ZELLE', 'CLASICA', 'BOLSATM', 'BANDECPREPAGO', 'SBERBANK'];
 const QVAPAY_META = {
-  CUP: { name: 'Banco CUP', icon: '🏦' },
-  MLC: { name: 'Banco MLC', icon: '💳' },
-  TROPIPAY: { name: 'Tropipay', icon: '💸' },
-  ETECSA: { name: 'Saldo ETECSA', icon: '📱' },
-  ZELLE: { name: 'Zelle', icon: '⚡' },
-  CLASICA: { name: 'Tarjeta Clásica', icon: '💳' },
-  BOLSATM: { name: 'Bolsa TM', icon: '👛' },
-  BANDECPREPAGO: { name: 'Bandec Prepago', icon: '💳' },
-  SBERBANK: { name: 'Sberbank', icon: '🏦' },
+  CUP: { name: 'Banco CUP', icon: '' },
+  MLC: { name: 'Banco MLC', icon: '' },
+  TROPIPAY: { name: 'Tropipay', icon: '' },
+  ETECSA: { name: 'Saldo ETECSA', icon: '' },
+  ZELLE: { name: 'Zelle', icon: '' },
+  CLASICA: { name: 'Tarjeta Clásica', icon: '' },
+  BOLSATM: { name: 'Bolsa TM', icon: '' },
+  BANDECPREPAGO: { name: 'Bandec Prepago', icon: '' },
+  SBERBANK: { name: 'Sberbank', icon: '' },
 };
 const GROUPS = [
   { id: 'main', title: 'Principales' },
@@ -121,7 +121,7 @@ export function mountRates(root, { compact = false, respectSelection = false, on
       const rows = Object.keys(q)
         .filter((c) => q[c] && typeof q[c].rate === 'number')
         .map((c) => {
-          const m = QVAPAY_META[c] || { name: c, icon: '💱' };
+          const m = QVAPAY_META[c] || { name: c, icon: '' };
           return { code: c, rate: q[c].rate, buy: q[c].buy, sell: q[c].sell, change: q[c].change || 'neutral', name: m.name, flag: m.icon, unit: 'por 1 USD' };
         });
       return sortCodes(rows, QVAPAY_ORDER);
@@ -135,7 +135,7 @@ export function mountRates(root, { compact = false, respectSelection = false, on
       .map((c) => {
         const local = CURRENCY_META[c];
         const m = meta[c] || {};
-        return { code: c, rate: rates[c], change: changes[c] || 'neutral', name: (local && local.name) || m.name || c, flag: local ? local.flag : '💱', group: m.group, tier: m.tier, order: m.order };
+        return { code: c, rate: rates[c], change: changes[c] || 'neutral', name: (local && local.name) || m.name || c, flag: local ? local.flag : '', group: m.group, tier: m.tier, order: m.order };
       });
     const selected = (d.settings && d.settings.selectedCurrencies) || [];
     if (respectSelection && selected.length > 0) rows = rows.filter((r) => selected.includes(r.code));

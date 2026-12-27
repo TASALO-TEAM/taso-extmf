@@ -17,7 +17,7 @@
     <!-- Header -->
     <header class="header">
       <div class="header-left">
-        <span class="logo-mark">💱</span>
+        <img class="logo-mark" src="../icons/icon48.png" width="20" height="20" alt="">
         <div class="brand-block">
           <span class="brand">TASALO</span>
         </div>
@@ -51,7 +51,7 @@
 
     <!-- Ticker -->
     <div class="ticker-section" id="tickerSection">
-      <div class="ticker-header" id="tickerToggle" title="Mostrar/ocultar ticker">
+      <button type="button" aria-expanded="false" class="ticker-header" id="tickerToggle" title="Mostrar/ocultar ticker">
         <span class="ticker-label">
           <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
@@ -64,7 +64,7 @@
             <polyline points="18 15 12 9 6 15"/>
           </svg>
         </span>
-      </div>
+      </button>
       <div class="ticker-body" id="tickerBody">
         <div class="ticker-wrapper" id="tickerWrapper">
           <div class="ticker-strip" id="tickerStrip">
@@ -77,7 +77,6 @@
     <!-- Footer -->
     <footer class="footer">
       <span class="footer-source">
-        <span class="footer-dot"></span>
         TASALO — Tasas referenciales de Cuba
       </span>
       <span class="footer-interval" id="footerInterval">—</span>

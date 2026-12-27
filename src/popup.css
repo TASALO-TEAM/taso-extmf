@@ -24,8 +24,8 @@
   --neutral: #86869c;
   --mono: 'JetBrains Mono', 'Courier New', monospace;
   --ui: 'Space Grotesk', system-ui, sans-serif;
-  --r-sm: 14px;
-  --r: 22px;
+  --r-sm: 8px;
+  --r: 12px;
   --r-lg: 28px;
   --ticker-inner: rgba(20, 20, 30, 0.88);
 
@@ -92,8 +92,6 @@ body::before {
   flex-direction: column;
   position: relative;
   background: var(--bg-glass);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
 }
 
 /* ═══════════════════════════════════════════════
@@ -242,11 +240,9 @@ body::before {
   align-items: center;
   gap: 6px;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   color: var(--text2);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .ticker-label svg { color: var(--accent); }
@@ -320,9 +316,9 @@ body::before {
   cursor: default;
 }
 
-.t-item .t-cur { font-size: 9px; color: var(--text2); letter-spacing: 0.06em; }
+.t-item .t-cur { font-size: 10px; color: var(--text2); letter-spacing: 0.06em; }
 .t-item .t-val { font-weight: 700; }
-.t-item .t-arr { font-size: 8px; }
+.t-item .t-arr { font-size: 10px; }
 
 .t-item.up .t-val, .t-item.up .t-arr { color: var(--up); }
 .t-item.down .t-val, .t-item.down .t-arr { color: var(--down); }
@@ -330,7 +326,7 @@ body::before {
 
 .t-sep {
   color: var(--text3);
-  font-size: 9px;
+  font-size: 10px;
   padding: 0 4px;
   opacity: 0.4;
   flex-shrink: 0;
@@ -356,16 +352,11 @@ body::before {
   color: var(--text3);
 }
 
-.footer-dot {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--down);
-  opacity: 0.8;
-}
-
 .footer-interval {
   font-family: var(--mono);
   font-size: 10px;
   color: var(--text3);
 }
+
+.ticker-header { width: 100%; border: 0; background: none; color: inherit; font: inherit; }
+.ticker-header:focus-visible, .icon-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }

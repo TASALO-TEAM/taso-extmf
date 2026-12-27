@@ -201,3 +201,7 @@ const debouncedStorageUpdate = debounce(async (changes) => {
 }, 100);
 
 browser.storage.onChanged.addListener((changes) => debouncedStorageUpdate(changes));
+
+// aria-expanded sigue al estado real del ticker (incluido el restaurado al abrir)
+const tickerBodyEl = document.getElementById('tickerBody');
+new MutationObserver(() => document.getElementById('tickerToggle').setAttribute('aria-expanded', String(tickerBodyEl.classList.contains('open')))).observe(tickerBodyEl, { attributes: true, attributeFilter: ['class'] });

@@ -13,7 +13,7 @@
   --card-high: var(--p-card-high);
   --text: var(--p-text);
   --text2: var(--p-text2);
-  --text3: var(--p-outline);
+  --text3: color-mix(in srgb, var(--p-text2) 80%, var(--p-outline));
   --accent: var(--p-accent);
   --on-accent: var(--p-on-accent);
   --accent-soft: color-mix(in srgb, var(--p-brand) var(--p-soft), transparent);
